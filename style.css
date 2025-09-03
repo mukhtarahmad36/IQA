@@ -434,3 +434,468 @@ footer {
     align-items: center;
   }
 }
+
+/* Contact Page Grid Layout */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 50% 50%;
+  gap: 0;
+  max-width: 1100px;
+  margin: 3rem auto;
+  background: #0a3d62;
+  box-shadow: 0 2px 12px #eee;
+  overflow: hidden;
+}
+.contact-left {
+  color: #fff;
+  padding: 2.5rem 2rem 2rem 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+.contact-img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px #22223b44;
+}
+.contact-info h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+.contact-info h3 {
+  font-size: 1.2rem;
+  font-weight: 500;
+  margin-bottom: 1.2rem;
+}
+.contact-info p {
+  font-size: 1.08rem;
+  margin-bottom: 0.7rem;
+}
+.contact-social {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+.contact-social img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+  filter: grayscale(0.3);
+  transition: filter 0.2s;
+}
+.contact-social img:hover {
+  filter: none;
+}
+.contact-right {
+  background: #fff;
+  color: #222;
+  padding: 2.5rem 2rem 2rem 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+.contact-right h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+}
+#contactForm {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+#contactForm label {
+  font-weight: 500;
+  margin-bottom: 0.3rem;
+}
+#contactForm input,
+#contactForm textarea {
+  width: 100%;
+  padding: 0.7rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  margin-bottom: 0.7rem;
+  font-family: inherit;
+}
+#contactForm button {
+  width: 120px;
+  padding: 0.7rem 0;
+  border-radius: 6px;
+  border: none;
+  font-size: 1.1rem;
+  font-weight: bold;
+  background: #145c43;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+#contactForm button:hover {
+  background: #0a3d62;
+}
+@media (max-width: 900px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+  .contact-left,
+  .contact-right {
+    padding: 2rem 1rem;
+  }
+}
+
+/* Quran Classes Section */
+.quran-classes {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px #eee;
+  max-width: 1200px;
+  margin: 3rem auto;
+  padding: 0;
+}
+.quran-classes-grid {
+  display: grid;
+  grid-template-columns: 50% 50%;
+  gap: 0;
+  align-items: center;
+}
+.quran-classes-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  min-height: 350px;
+  max-height: 500px;
+  display: block;
+}
+.quran-classes-content {
+  padding: 3rem 2.5rem 2.5rem 2.5rem;
+  color: #222;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+.quran-classes-content h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1.2rem;
+  line-height: 1.2;
+}
+.tajweed-green {
+  color: #6cc24a;
+  font-weight: 700;
+}
+.quran-classes-content p {
+  font-size: 1.08rem;
+  margin-bottom: 2rem;
+  line-height: 1.7;
+}
+.quran-classes-links {
+  display: flex;
+  gap: 2rem;
+  margin-top: 1.2rem;
+}
+.quran-link {
+  color: #222;
+  font-weight: 500;
+  text-decoration: none;
+  border-bottom: 2px solid #6cc24a;
+  padding-bottom: 2px;
+  transition: color 0.2s, border-color 0.2s;
+}
+.quran-link:hover {
+  color: #6cc24a;
+  border-color: #222;
+}
+@media (max-width: 900px) {
+  .quran-classes-grid {
+    grid-template-columns: 1fr;
+  }
+  .quran-classes-img img {
+    border-radius: 16px 16px 0 0;
+    max-height: 300px;
+  }
+  .quran-classes-content {
+    padding: 2rem 1rem;
+  }
+}
+
+/* Who We Are Section */
+.who-we-are {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px #eee;
+  max-width: 1200px;
+  margin: 3rem auto;
+  padding: 2.5rem 2rem;
+  text-align: center;
+}
+.who-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.7rem;
+  letter-spacing: 1px;
+}
+.who-desc {
+  font-size: 1.08rem;
+  margin-bottom: 2.2rem;
+  color: #222;
+}
+.who-grid {
+  display: grid;
+  grid-template-columns: 50% 50%;
+  gap: 0;
+  align-items: center;
+  margin-top: 1.5rem;
+}
+.who-img img {
+  width: 100%;
+  border-radius: 12px;
+  min-height: 300px;
+  max-height: 400px;
+  object-fit: cover;
+  display: block;
+}
+.who-content {
+  text-align: left;
+  padding-left: 2.5rem;
+}
+.who-content h3 {
+  font-size: 1.7rem;
+  font-weight: 700;
+  margin-bottom: 1.2rem;
+}
+.who-content p {
+  font-size: 1.08rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.7;
+}
+.who-link {
+  color: #6cc24a;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 2px solid #6cc24a;
+  padding-bottom: 2px;
+  transition: color 0.2s, border-color 0.2s;
+}
+.who-link:hover {
+  color: #222;
+  border-color: #222;
+}
+@media (max-width: 900px) {
+  .who-grid {
+    grid-template-columns: 1fr;
+  }
+  .who-content {
+    padding-left: 0;
+    margin-top: 1.5rem;
+    text-align: center;
+  }
+  .who-img img {
+    max-height: 220px;
+  }
+}
+
+/* Learn Arabic Online Section */
+.arabic-online {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px #eee;
+  max-width: 1200px;
+  margin: 3rem auto;
+  padding: 2.5rem 2rem;
+}
+.arabic-grid {
+  display: grid;
+  grid-template-columns: 55% 45%;
+  gap: 0;
+  align-items: center;
+}
+.arabic-content {
+  text-align: left;
+  padding-right: 2.5rem;
+}
+.arabic-content h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1.2rem;
+}
+.arabic-content p {
+  font-size: 1.08rem;
+  margin-bottom: 2rem;
+  line-height: 1.7;
+}
+.arabic-link {
+  color: #222;
+  font-weight: 500;
+  text-decoration: none;
+  border-bottom: 2px solid #6cc24a;
+  padding-bottom: 2px;
+  transition: color 0.2s, border-color 0.2s;
+}
+.arabic-link:hover {
+  color: #6cc24a;
+  border-color: #222;
+}
+.arabic-img img {
+  width: 100%;
+  border-radius: 12px;
+  min-height: 250px;
+  max-height: 400px;
+  object-fit: cover;
+  display: block;
+}
+@media (max-width: 900px) {
+  .arabic-grid {
+    grid-template-columns: 1fr;
+  }
+  .arabic-content {
+    padding-right: 0;
+    margin-bottom: 1.5rem;
+    text-align: center;
+  }
+  .arabic-img img {
+    max-height: 220px;
+  }
+}
+
+/* Online Quran Classes Section */
+.online-quran-classes {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px #eee;
+  max-width: 1200px;
+  margin: 3rem auto;
+  padding: 2.5rem 2rem;
+}
+.online-quran-grid {
+  display: grid;
+  grid-template-columns: 50% 50%;
+  gap: 0;
+  align-items: center;
+}
+.online-quran-img img {
+  width: 100%;
+  border-radius: 12px;
+  min-height: 250px;
+  max-height: 400px;
+  object-fit: cover;
+  display: block;
+}
+.online-quran-content {
+  text-align: left;
+  padding-left: 2.5rem;
+}
+.online-quran-content h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1.2rem;
+}
+.online-quran-content p {
+  font-size: 1.08rem;
+  margin-bottom: 2rem;
+  line-height: 1.7;
+}
+.online-quran-link {
+  color: #222;
+  font-weight: 500;
+  text-decoration: none;
+  border-bottom: 2px solid #6cc24a;
+  padding-bottom: 2px;
+  transition: color 0.2s, border-color 0.2s;
+}
+.online-quran-link:hover {
+  color: #6cc24a;
+  border-color: #222;
+}
+@media (max-width: 900px) {
+  .online-quran-grid {
+    grid-template-columns: 1fr;
+  }
+  .online-quran-content {
+    padding-left: 0;
+    margin-top: 1.5rem;
+    text-align: center;
+  }
+  .online-quran-img img {
+    max-height: 220px;
+  }
+}
+
+/* Learn Quran Section */
+.learn-quran {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px #eee;
+  max-width: 1200px;
+  margin: 3rem auto;
+  padding: 2.5rem 2rem;
+}
+.learn-quran-grid {
+  display: grid;
+  grid-template-columns: 55% 45%;
+  gap: 0;
+  align-items: center;
+}
+.learn-quran-content {
+  text-align: left;
+  padding-right: 2.5rem;
+}
+.learn-quran-content h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1.2rem;
+}
+.learn-quran-content p {
+  font-size: 1.08rem;
+  margin-bottom: 2rem;
+  line-height: 1.7;
+}
+.learn-quran-link {
+  color: #222;
+  font-weight: 500;
+  text-decoration: none;
+  border-bottom: 2px solid #6cc24a;
+  padding-bottom: 2px;
+  transition: color 0.2s, border-color 0.2s;
+}
+.learn-quran-link:hover {
+  color: #6cc24a;
+  border-color: #222;
+}
+.learn-quran-img img {
+  width: 100%;
+  border-radius: 12px;
+  min-height: 250px;
+  max-height: 400px;
+  object-fit: cover;
+  display: block;
+}
+@media (max-width: 900px) {
+  .learn-quran-grid {
+    grid-template-columns: 1fr;
+  }
+  .learn-quran-content {
+    padding-right: 0;
+    margin-bottom: 1.5rem;
+    text-align: center;
+  }
+  .learn-quran-img img {
+    max-height: 220px;
+  }
+}
+
+.free-trial-section {
+  text-align: center;
+  padding-inline: 40px;
+
+  margin-bottom: 20px;
+}
+.free-trial-section a {
+  text-decoration: none;
+  color: #0a3d62;
+  font-weight: bold;
+}

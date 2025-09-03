@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Register - Iqra Quran Academy</title>
+    <title>Contact Us - Iqra Quran Academy</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
@@ -23,35 +23,114 @@
       </nav>
     </header>
     <main>
-      <section class="hero">
-        <h1>Register</h1>
-        <p>Fill out the form below to register for a course.</p>
-      </section>
-      <section
-        style="
-          max-width: 600px;
-          margin: 2rem auto;
-          background: #fff;
-          padding: 2rem;
-          border-radius: 8px;
-          box-shadow: 0 2px 8px #eee;
-        "
-      >
-        <form id="registerForm">
-          <label for="name">Full Name:</label><br />
-          <input type="text" id="name" name="name" required /><br /><br />
-          <label for="email">Email:</label><br />
-          <input type="email" id="email" name="email" required /><br /><br />
-          <label for="course">Select Course:</label><br />
-          <select id="course" name="course" required>
-            <option value="Quran Reading">Quran Reading</option>
-            <option value="Quran Memorization">Quran Memorization</option>
-            <option value="Tajweed Course">Tajweed Course</option>
-            <option value="Arabic Language">Arabic Language</option></select
-          ><br /><br />
-          <button type="submit" class="cta-btn">Register</button>
-        </form>
-        <div id="registerMsg" style="margin-top: 1rem; color: green"></div>
+      <section class="contact-grid">
+        <div class="contact-left">
+          <img
+            src="./images/masjid-nabwi.jpg"
+            alt="Mosque"
+            class="contact-img"
+          />
+          <div class="contact-info">
+            <h1>Get in touch</h1>
+            <h3>GET IN TOUCH</h3>
+            <p>You can contact us from any part of the world.</p>
+            <p>Email: info@iqraquranacademy.com</p>
+            <p>
+              <a
+                href="tel:+923214096144"
+                style="
+                  color: inherit;
+                  text-decoration: none;
+                  display: inline-flex;
+                  align-items: center;
+                  font-size: 1.15rem;
+                "
+              >
+                <span style="font-size: 1.3em; margin-right: 7px">📞</span>
+                +923214096144
+              </a>
+            </p>
+            <div class="contact-social">
+              <a
+                href="https://wa.me/yourwhatsappphonenumber"
+                target="_blank"
+                rel="noopener"
+                ><img
+                  src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+                  alt="WhatsApp"
+              /></a>
+              <a
+                href="https://facebook.com/yourfacebookusername"
+                target="_blank"
+                rel="noopener"
+                ><img
+                  src="https://upload.wikimedia.org/wikipedia/commons/4/44/Facebook_Logo.png"
+                  alt="Facebook"
+              /></a>
+              <a
+                href="https://instagram.com/yourinstagramusername"
+                target="_blank"
+                rel="noopener"
+                ><img
+                  src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png"
+                  alt="Instagram"
+              /></a>
+              <a
+                href="mailto:info@iqraquranacademy.com"
+                target="_blank"
+                rel="noopener"
+                ><img
+                  src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Mail_%28iOS%29.svg"
+                  alt="Email"
+              /></a>
+            </div>
+          </div>
+        </div>
+        <div class="contact-right">
+          <h2>Get in touch</h2>
+          <form id="contactForm">
+            <label for="name">First Name</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Enter Your First Name"
+              required
+            />
+            <label for="email">Email *</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Email Address"
+              required
+            />
+            <label for="subject">Subject *</label>
+            <input
+              type="text"
+              id="subject"
+              name="subject"
+              placeholder="Subject"
+              required
+            />
+            <label for="message">Message *</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              placeholder="Your message..."
+              required
+            ></textarea>
+            <button
+              type="submit"
+              class="cta-btn"
+              style="background: #145c43; color: #fff"
+            >
+              SEND
+            </button>
+          </form>
+          <div id="contactMsg" style="margin-top: 1rem; color: green"></div>
+        </div>
       </section>
     </main>
     <footer>
@@ -59,10 +138,10 @@
     </footer>
     <script src="script.js"></script>
     <script>
-      document.getElementById("registerForm").onsubmit = function (e) {
+      document.getElementById("contactForm").onsubmit = function (e) {
         e.preventDefault();
-        document.getElementById("registerMsg").innerText =
-          "Thank you for registering! We will contact you soon.";
+        document.getElementById("contactMsg").innerText =
+          "Thank you for contacting us! We will reply soon.";
         this.reset();
       };
     </script>
